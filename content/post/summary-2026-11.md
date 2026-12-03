@@ -4,7 +4,7 @@ description = "Koniec roku i kondycja portfeli"
 tags = [
     "podsumowanie"
 ]
-date = 2026-12-03T09:00:00Z
+date = 2026-12-02T09:00:00Z
 author = "dywidendowo"
 +++
 
