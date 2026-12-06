@@ -1,24 +1,113 @@
-baseurl = "/"
+baseURL = "/"
 title = "Dywidendowo blog"
-theme = "ghostwriter"
+theme = "PaperMod"
+languageCode = "pl"
+defaultContentLanguage = "pl"
 
-[Params]
-    mainSections = ["post"]
-    intro = true
-    headline = "Inwestor."
-    description = "Pokazuję swoją drogę do pasywnego dochodu 2500zł miesięcznie z dywidend."
-    twitter = "https://x.com/dywidendowopl"
-    email = "dywidendowo@gmail.com"
-    opengraph = true
-    shareTwitter = true
-    dateFormat = "Mon, Jan 2, 2006"
-    newsletter = "https://6c25405f.sibforms.com/serve/MUIFAJcs3g060UyTETaeSrZ_cY20iYN3pfl4U6rAMlHDegYUd49nxDzH5et1bzp3wwukil331cxvvLxhGSZnHx2_JmYJD_ulut0fhYc5H2KCY1WtvojUf1CgV9IzWQ8sCd9C4btQGxYOwfYXRumiFEaHKAphJAiTRqjbIVkmK0iHMh4wYeiFYzlG9NKvgwNBJJflT4AnRvP-egto"
+[languages.pl]
+  languageName = "Polski"
+  weight = 1
 
-[Permalinks]
-    post = "/:contentbasename/"
+[params]
+  description = "Pokazuję swoją drogę do pasywnego dochodu 2500zł miesięcznie z dywidend."
+  author = "Dywidendowo"
+  defaultTheme = "auto"
+  ShowReadingTime = true
+  ShowShareButtons = true
+  ShareButtons = ["x", "linkedin", "reddit", "facebook"]
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowCodeCopyButtons = false
+  ShowToc = true
+  hideSummary = true
+  ShowRssButtonInSectionTermList = true
+  mainSections = ["post"]
+  DateFormat = ":date_long"
+
+  [params.homeInfoParams]
+    Title = "Inwestor."
+    Content = "Pokazuję swoją drogę do pasywnego dochodu 2500zł miesięcznie z dywidend."
+
+  [params.schema]
+    publisherType = "Person"
+
+[[params.socialIcons]]
+  name = "x"
+  url = "https://x.com/dywidendowopl"
+  title = "X"
+
+[[params.socialIcons]]
+  name = "email"
+  url = "mailto:dywidendowo@gmail.com"
+  title = "E-mail"
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
+[permalinks]
+  post = "/:contentbasename/"
 
 [markup.goldmark.renderer]
   unsafe = true
 
 [security.funcs]
   getenv = ['^HUGO_', '^CI$', '^VERCEL_OBSERVABILITY_CLIENT_CONFIG$']
+
+[[menu.main]]
+  identifier = "about"
+  name = "O mnie"
+  url = "/page/about/"
+  weight = 1
+
+[[menu.main]]
+  identifier = "contact"
+  name = "Kontakt"
+  url = "/page/contact/"
+  weight = 2
+
+[[menu.main]]
+  identifier = "newsletter-link"
+  name = "Newsletter"
+  url = "/newsletter/"
+  weight = 3
+
+[[menu.main]]
+  identifier = "archives"
+  name = "Archiwum"
+  url = "/archives/"
+  weight = 4
+
+[[menu.main]]
+  identifier = "search"
+  name = "Szukaj"
+  url = "/search/"
+  weight = 5
+
+[[menu.main]]
+  identifier = "coffee"
+  name = "Postaw kawę"
+  url = "https://buycoffee.to/dywidendowo"
+  weight = 6
+
+[module]
+  [[module.mounts]]
+    source = "content"
+    target = "content"
+  [[module.mounts]]
+    source = "draft/papermod/content"
+    target = "content"
+  [[module.mounts]]
+    source = "layouts"
+    target = "layouts"
+  [[module.mounts]]
+    source = "draft/papermod/layouts"
+    target = "layouts"
+  [[module.mounts]]
+    source = "static"
+    target = "static"
+  [[module.mounts]]
+    source = "archetypes"
+    target = "archetypes"
+  [[module.mounts]]
+    source = "draft/papermod/assets"
+    target = "assets"

@@ -3,6 +3,7 @@ title = "Kontakt"
 date = 2026-05-03T09:00:00Z
 author = "Dywidendowo"
 description = "Jak się można ze mną skontaktować?"
+ShowToc = false
 +++
 
 ## Contact

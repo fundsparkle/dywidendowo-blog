@@ -17,3 +17,5 @@ Główne założenia portfela:
 - Najważniejszy cel inwestycyjny do osiągnięcia: 2500 zł miesięcznie z dywidend
 
 Pozdrawiam i zachęcam do śledzenia na [X](https://x.com/dywidendowopl)! 👋
+
+Treści na blogu mają charakter wyłącznie informacyjny i edukacyjny – nie stanowią doradztwa inwestycyjnego.
