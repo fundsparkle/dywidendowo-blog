@@ -1,0 +1,18 @@
+{{ $src := "/_vercel/insights/script.js" }}
+{{ $raw := os.Getenv "VERCEL_OBSERVABILITY_CLIENT_CONFIG" }}
+{{ if $raw }}
+    {{ $config := unmarshal $raw }}
+    {{ with index $config "analytics" }}
+        {{ with index . "scriptSrc" }}
+            {{ if hasPrefix . "/" }}
+                {{ $src = . }}
+            {{ else }}
+                {{ $src = printf "/%s" . }}
+            {{ end }}
+        {{ end }}
+    {{ end }}
+{{ end }}
+<script>
+    window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+</script>
+<script defer src="{{ $src }}"></script>

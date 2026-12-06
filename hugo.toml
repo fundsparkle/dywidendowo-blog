@@ -19,3 +19,6 @@ theme = "ghostwriter"
 
 [markup.goldmark.renderer]
   unsafe = true
+
+[security.funcs]
+  getenv = ['^HUGO_', '^CI$', '^VERCEL_OBSERVABILITY_CLIENT_CONFIG$']
