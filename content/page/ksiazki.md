@@ -7,6 +7,8 @@ ShowToc = false
 
 Książki, które mogę polecić jeśli interesuje Cię świat finansów, giełdy i psychologii. Kolejność pozycji losowa. Serdecznie polecam!
 
+<p class="affiliate-note">Linki do Ceneo są linkami partnerskimi. Jeśli po kliknięciu kupisz książkę, mogę otrzymać prowizję. Nie wpływa to na cenę dla Ciebie.</p>
+
 - Tae Kim — [Nvidia - droga do sukcesu](https://www.ceneo.pl/182671741#crid=827600&pid=31609)
 - Andre Kostolany — [Psychologia giełdy](https://www.ceneo.pl/163997062#crid=827603&pid=31609)
 - Nick Maggiulli — [Po prostu kupuj](https://www.ceneo.pl/160347959#crid=827604&pid=31609)
