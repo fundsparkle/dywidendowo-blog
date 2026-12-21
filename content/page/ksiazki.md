@@ -2,7 +2,6 @@
 title = "Książki"
 date = 2026-12-21T09:00:00Z
 author = "Dywidendowo"
-description = "Książki, które polecam."
 ShowToc = false
 +++
 
