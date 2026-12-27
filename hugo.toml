@@ -25,7 +25,7 @@ defaultContentLanguage = "pl"
 
   [params.homeInfoParams]
     Title = "Inwestor."
-    Content = "Pokazuję swoją drogę do pasywnego dochodu 2500zł miesięcznie z dywidend."
+    Content = "Pokazuję swoją drogę do pasywnego dochodu 2500zł miesięcznie z dywidend. Newsletter: [zapisz się na Substacku](/newsletter/)."
 
   [params.schema]
     publisherType = "Person"
@@ -39,6 +39,11 @@ defaultContentLanguage = "pl"
   name = "email"
   url = "mailto:dywidendowo@gmail.com"
   title = "E-mail"
+
+[[params.socialIcons]]
+  name = "substack"
+  url = "https://dividendovo.substack.com"
+  title = "Substack"
 
 [outputs]
   home = ["HTML", "RSS", "JSON"]

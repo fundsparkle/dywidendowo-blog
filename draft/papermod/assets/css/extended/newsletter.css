@@ -1,0 +1,25 @@
+.newsletter-frame {
+    display: block;
+    margin: 0.5rem auto 1.25rem auto;
+    width: 100%;
+    max-width: 480px;
+    height: 320px;
+    border: 1px solid var(--border);
+    background: #fff;
+}
+
+.subscribe-cta {
+    margin: 1.75rem 0 0.5rem;
+    padding: 1rem 1.1rem;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    background: var(--code-bg);
+}
+
+.subscribe-cta p {
+    margin: 0;
+}
+
+.subscribe-cta a {
+    font-weight: 600;
+}
