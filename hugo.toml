@@ -25,7 +25,7 @@ defaultContentLanguage = "pl"
 
   [params.homeInfoParams]
     Title = "Inwestor."
-    Content = "Pokazuję swoją drogę do pasywnego dochodu 2500zł miesięcznie z dywidend. Newsletter: [zapisz się na Substacku](/newsletter/)."
+    Content = "Pokazuję swoją drogę do pasywnego dochodu 2500zł miesięcznie z dywidend."
 
   [params.schema]
     publisherType = "Person"
